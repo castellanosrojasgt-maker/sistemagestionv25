@@ -1,0 +1,20 @@
+
+   ParseError 
+
+  Unclosed '(' on line 50 does not match '}'
+
+  at routes\web.php:62
+    [90m 58[0m[90m▕ [0m[35;1m    [0m[39;1mRoute[0m[35;1m::[0m[39;1mput[0m[35;1m([0m[37m'/admin/plantillas/{id}'[0m[35;1m, [App\Http\Controllers\PlantillaAdminController::class, [0m[37m'update'[0m[35;1m])->[0m[39;1mname[0m[35;1m([0m[37m'admin.plantillas.update'[0m[35;1m);[0m
+    [90m 59[0m[90m▕ [0m[35;1m    [0m[39;1mRoute[0m[35;1m::[0m[39;1mpost[0m[35;1m([0m[37m'/admin/plantillas/{id}/toggle'[0m[35;1m, [App\Http\Controllers\PlantillaAdminController::class, [0m[37m'toggleActivo'[0m[35;1m])->[0m[39;1mname[0m[35;1m([0m[37m'admin.plantillas.toggle'[0m[35;1m);[0m
+    [90m 60[0m[90m▕ [0m[35;1m    [0m[39;1mRoute[0m[35;1m::[0m[39;1mdelete[0m[35;1m([0m[37m'/admin/plantillas/{id}'[0m[35;1m, [App\Http\Controllers\PlantillaAdminController::class, [0m[37m'destroy'[0m[35;1m])->[0m[39;1mname[0m[35;1m([0m[37m'admin.plantillas.destroy'[0m[35;1m);[0m
+    [90m 61[0m[90m▕ [0m[35;1m    }[0m
+[31;1m  ➜ [0m[3;1m 62[0m[90m▕ [0m[35;1m    });[0m
+    [90m 63[0m[90m▕ [0m
+    [90m 64[0m[90m▕ [0m[35;1mrequire [0m[39;1m__DIR__[0m[35;1m.[0m[37m'/auth.php'[0m[35;1m;[0m
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\Router.php:526
+      Illuminate\Routing\RouteFileRegistrar::register("C:\laragon\www\sistemagestionv25\bootstrap/../routes/web.php")
+
+  2   vendor\laravel\framework\src\Illuminate\Routing\Router.php:480
+      Illuminate\Routing\Router::loadRoutes("C:\laragon\www\sistemagestionv25\bootstrap/../routes/web.php")
+

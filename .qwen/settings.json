@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php *)",
+      "Bash(c:\\laragon\\www\\sistemagestionv25\\vendor\\bin\\php *)",
+      "Bash(c:\\laragon\\bin\\php\\php-8.3.6\\php.exe *)",
+      "Bash(mkdir *)",
+      "Bash(\"c:\\laragon\\bin\\php\\php-8.2.12-win32-vs16-x64\\php.exe\" *)",
+      "Bash(\"c:\\laragon\\bin\\php\\php-8.3.30-win32-vs16-x64\\php.exe\" *)",
+      "Bash(mysqldump *)",
+      "Bash(\"c:\\laragon\\bin\\mysql\\mysql-8.4.3-winx64\\bin\\mysqldump.exe\" *)",
+      "Bash(xcopy *)",
+      "Bash(\"c:\\laragon\\bin\\mysql\\mysql-8.4.3-winx64\\bin\\mysql.exe\" *)",
+      "Bash(mysql *)",
+      "Read(c:\\laragon\\www\\sistemagestionv26/**)",
+      "Bash(copy *)",
+      "Bash(c:\\laragon\\bin\\php\\php8.4.x-win64\\php *)",
+      "Bash(c:\\laragon\\bin\\php\\php-8.3.30-win32-vs16-x64\\php *)"
+    ]
+  },
+  "$version": 3
+}
